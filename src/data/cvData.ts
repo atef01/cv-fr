@@ -6,7 +6,7 @@ export const contactDataByLang: Record<Language, ContactInfo> = {
   fr: {
     name: "Atef Zoiaidi",
     title: "Développeur Full Stack Senior",
-    subtitle: "Java • Angular • Python • Systèmes d'IA & E-commerce",
+    subtitle: "Ingénierie IA • Backend & Outils pour développeurs • Java • Angular • Python",
     location: "Tunis, Tunisie",
     phone: "+216 55 791 882",
     email: "atef.zoiaidi@gmail.com",
@@ -15,8 +15,8 @@ export const contactDataByLang: Record<Language, ContactInfo> = {
   },
   en: {
     name: "Atef Zoiaidi",
-    title: "Senior Full Stack Developer",
-    subtitle: "Java • Angular • Python • AI Systems & E-commerce",
+    title: "Senior Full-Stack Developer",
+    subtitle: "AI Engineering • Backend & Developer Tools • Java • Angular • Python",
     location: "Tunis, Tunisia",
     phone: "+216 55 791 882",
     email: "atef.zoiaidi@gmail.com",
@@ -32,17 +32,17 @@ export const skillCategoriesByLang: Record<Language, SkillCategory[]> = {
     {
       category: "Langages de programmation",
       iconName: "Code2",
-      skills: ["Java", "Python", "JavaScript", "TypeScript", "PHP"]
+      skills: ["Java", "Python", "TypeScript", "JavaScript", "PHP"]
     },
     {
       category: "Frameworks & Technologies",
       iconName: "Layers",
-      skills: ["Spring Boot", "Django", "Angular", "JavaFX", "Laravel", "FastAPI", "WebPack"]
+      skills: ["Spring Boot", "Django", "Angular", "JavaFX", "FastAPI", "Webpack"]
     },
     {
-      category: "Intelligence Artificielle & Données",
+      category: "Intelligence Artificielle & Ingénierie IA",
       iconName: "BrainCircuit",
-      skills: ["NLP (SpaCy)", "Machine Learning", "CLIP", "APIs LLM (OpenAI, Claude)", "Recherche Vectorielle (Milvus, Qdrant)", "NLP Gensim", "Scikit-learn", "Labelstud", "Doccano", "LangChain4j"]
+      skills: ["LLM APIs (OpenAI, Claude)", "RAG", "Recherche Sémantique", "Embeddings", "Vector Search (Milvus, Qdrant)", "NLP (SpaCy, Gensim)", "Agents IA & Multi-Agent", "Machine Learning", "CLIP", "LangChain4j", "Scikit-learn", "Label Studio", "Doccano"]
     },
     {
       category: "E-commerce & CMS",
@@ -52,12 +52,12 @@ export const skillCategoriesByLang: Record<Language, SkillCategory[]> = {
     {
       category: "APIs & Intégrations",
       iconName: "Webhook",
-      skills: ["Google Cloud Console", "Facebook Meta Marketing API", "WIX APS", "Shopify APS", "Magento APIs", "Google Ads API"]
+      skills: ["REST APIs", "Google Cloud Console", "Facebook Meta Marketing API", "WIX APS", "Shopify APS", "Magento APIs", "Google Ads API"]
     },
     {
       category: "Cloud & DevOps",
       iconName: "Cloud",
-      skills: ["Google Cloud Platform (GCP)", "AWS", "Docker", "Git", "Selenium"]
+      skills: ["Google Cloud Platform (GCP)", "AWS", "Docker", "Git"]
     },
     {
       category: "Bases de données",
@@ -67,24 +67,24 @@ export const skillCategoriesByLang: Record<Language, SkillCategory[]> = {
     {
       category: "Scraping & Automatisation",
       iconName: "Bot",
-      skills: ["Beautiful Soup", "Playwright", "Selenium", "Scrapy", "Pytest", "Locust"]
+      skills: ["Beautiful Soup", "Playwright", "Selenium", "Scrapy", "Pytest"]
     }
   ],
   en: [
     {
       category: "Programming Languages",
       iconName: "Code2",
-      skills: ["Java", "Python", "JavaScript", "TypeScript", "PHP"]
+      skills: ["Java", "Python", "TypeScript", "JavaScript", "PHP"]
     },
     {
       category: "Frameworks & Technologies",
       iconName: "Layers",
-      skills: ["Spring Boot", "Django", "Angular", "JavaFX", "Laravel", "FastAPI", "WebPack"]
+      skills: ["Spring Boot", "Django", "Angular", "JavaFX", "FastAPI", "Webpack"]
     },
     {
-      category: "Artificial Intelligence & Data",
+      category: "Artificial Intelligence & AI Engineering",
       iconName: "BrainCircuit",
-      skills: ["NLP (SpaCy)", "Machine Learning", "CLIP", "LLM APIs (OpenAI, Claude)", "Vector Search (Milvus, Qdrant)", "NLP Gensim", "Scikit-learn", "Labelstud", "Doccano", "LangChain4j"]
+      skills: ["LLM APIs (OpenAI, Claude)", "RAG", "Semantic Search", "Embeddings", "Vector Search (Milvus, Qdrant)", "NLP (SpaCy, Gensim)", "AI Agents & Multi-Agent", "Machine Learning", "CLIP", "LangChain4j", "Scikit-learn", "Label Studio", "Doccano"]
     },
     {
       category: "E-commerce & CMS",
@@ -94,12 +94,12 @@ export const skillCategoriesByLang: Record<Language, SkillCategory[]> = {
     {
       category: "APIs & Integrations",
       iconName: "Webhook",
-      skills: ["Google Cloud Console", "Facebook Meta Marketing API", "WIX APS", "Shopify APS", "Magento APIs", "Google Ads API"]
+      skills: ["REST APIs", "Google Cloud Console", "Facebook Meta Marketing API", "WIX APS", "Shopify APS", "Magento APIs", "Google Ads API"]
     },
     {
       category: "Cloud & DevOps",
       iconName: "Cloud",
-      skills: ["Google Cloud Platform (GCP)", "AWS", "Docker", "Git", "Selenium"]
+      skills: ["Google Cloud Platform (GCP)", "AWS", "Docker", "Git"]
     },
     {
       category: "Databases",
@@ -109,7 +109,7 @@ export const skillCategoriesByLang: Record<Language, SkillCategory[]> = {
     {
       category: "Scraping & Automation",
       iconName: "Bot",
-      skills: ["Beautiful Soup", "Playwright", "Selenium", "Scrapy", "Pytest", "Locust"]
+      skills: ["Beautiful Soup", "Playwright", "Selenium", "Scrapy", "Pytest"]
     }
   ]
 };
@@ -126,15 +126,11 @@ export const experiencesByLang: Record<Language, Experience[]> = {
       startYear: 2020,
       isCurrent: true,
       highlights: [
-        "Migration d'une application marketing monolithique développée en Django vers une architecture moderne basée sur Django (API REST) et Angular, afin d'améliorer la maintenabilité, les performances et l'évolutivité.",
-        "Intégration des APIs Google Ads et Meta (Facebook Marketing API) pour automatiser les campagnes publicitaires et la synchronisation des données.",
-        "Développement de widgets JavaScript avec Webpack, conçus pour être légers, réutilisables et facilement intégrables sur différentes plateformes CMS.",
-        "Conception, développement et maintenance de plugins PHP pour WordPress, PrestaShop et Magento avec implémentation de nouvelles fonctionnalités et améliorations.",
-        "Conception et développement d'applications Shopify et Wix permettant la synchronisation des boutiques et des données produits avec la plateforme.",
-        "Développement de solutions de web scraping et d'automatisation pour synchroniser les produits et les données des boutiques en ligne avec la plateforme.",
-        "Conception et développement d'une solution basée sur des agents IA et des LLM pour optimiser les catalogues produits et les campagnes publicitaires, en automatisant l'enrichissement des données, la génération de contenus, la détection d'anomalies et les recommandations d'optimisation.",
-        "Intégration d'APIs de modèles de langage (LLM) pour enrichir les contenus campagnes & produits et automatiser les traitements basés sur l'IA.",
-        "Conception et développement de nouvelles fonctionnalités marketing et analytiques pour une plateforme e-commerce."
+        "Développement et maintenance d'applications web avec Django, APIs REST et Angular.",
+        "Développement d'intégrations et de plugins pour PrestaShop, Magento, Shopify, Wix et WordPress.",
+        "Web scraping et automatisation pour la synchronisation de produits.",
+        "Solutions basées sur l'IA utilisant des LLM et des agents IA pour l'enrichissement de catalogues produits et l'optimisation de campagnes marketing.",
+        "Intégration d'APIs de modèles de langage (LLM) pour la génération de contenu et le traitement automatisé de données."
       ],
       technologies: [
         "Python", "Django", "Angular", "REST API", "Google Ads API", "Meta API",
@@ -150,8 +146,10 @@ export const experiencesByLang: Record<Language, Experience[]> = {
       period: "Mai 2017 – Février 2020",
       startYear: 2017,
       highlights: [
-        "Conception et développement d'une plateforme collaborative destinée à digitaliser la relation entre les entreprises et les experts-comptables, permettant l'échange, la consultation et l'exploitation en temps réel des documents et données comptables (factures, pièces justificatives, documents administratifs) avec PHP, jQuery et Bootstrap (https://rosyscom.com).",
-        "Conception, développement et maintenance d'applications desktop, web et mobile pour des solutions Fintech (encyclopédie numérique) avec Java Android, Angular et JavaFX, incluant l'évolution des fonctionnalités, la correction des anomalies et l'optimisation des performances (cabinet – Tunis - https://www.cabinetamamou.net)."
+        "Conception et développement d'applications métiers collaboratives et de solutions de gestion documentaire.",
+        "Développement d'applications desktop, web et mobiles avec Java, Angular, JavaFX, PHP et Python.",
+        "Solutions de recherche sémantique avec LangChain4j et embeddings.",
+        "Dashboards d'administration et modules de gestion métier."
       ],
       technologies: [
         "Java", "Android", "Angular", "JavaFX", "PHP", "jQuery", "Bootstrap", "MySQL"
@@ -169,15 +167,11 @@ export const experiencesByLang: Record<Language, Experience[]> = {
       startYear: 2020,
       isCurrent: true,
       highlights: [
-        "Migrated a monolithic marketing application built in Django to a modern architecture based on Django REST API and Angular, significantly improving maintainability, performance, and scalability.",
-        "Integrated Google Ads API and Meta Facebook Marketing API to automate ad campaign management and real-time data synchronization.",
-        "Developed custom lightweight JavaScript widgets with Webpack engineered for seamless integration across multiple CMS platforms.",
-        "Designed, built, and maintained custom PHP plugins for WordPress, PrestaShop, and Magento with ongoing feature additions and performance tuning.",
-        "Developed Shopify and Wix apps enabling automated store catalog and product data synchronization with the core platform.",
-        "Engineered web scraping and automation tools to continuously sync e-commerce product catalogs and operational data.",
-        "Built an AI-agent and LLM-driven solution to optimize product catalogs and ad campaigns through automated data enrichment, content generation, anomaly detection, and smart recommendations.",
-        "Integrated Large Language Model (LLM) APIs to generate campaign copy and automate AI-driven data processing workflows.",
-        "Designed and implemented new marketing and analytics features for an enterprise e-commerce platform."
+        "Development and maintenance of web applications using Django, REST APIs, and Angular.",
+        "Development of integrations and plugins for PrestaShop, Magento, Shopify, Wix, and WordPress.",
+        "Web scraping and automation for product synchronization.",
+        "AI-powered solutions using LLMs and AI agents for product catalog enrichment and marketing campaign optimization.",
+        "Integration of language model APIs for content generation and automated data processing."
       ],
       technologies: [
         "Python", "Django", "Angular", "REST API", "Google Ads API", "Meta API",
@@ -193,8 +187,10 @@ export const experiencesByLang: Record<Language, Experience[]> = {
       period: "May 2017 – February 2020",
       startYear: 2017,
       highlights: [
-        "Designed and built a collaborative platform digitalizing relationships between companies and certified accountants for real-time document exchange and processing using PHP, jQuery, and Bootstrap (rosyscom.com).",
-        "Engineered and maintained desktop, web, and mobile Fintech solutions (digital legal encyclopedia) using Java Android, Angular, and JavaFX, optimizing application performance and feature sets (cabinetamamou.net)."
+        "Development of collaborative business applications and document management solutions.",
+        "Development of desktop, web, and mobile applications using Java, Angular, JavaFX, PHP, and Python.",
+        "Semantic search solutions using LangChain4j and embeddings.",
+        "Administration dashboards and business management modules."
       ],
       technologies: [
         "Java", "Android", "Angular", "JavaFX", "PHP", "jQuery", "Bootstrap", "MySQL"
@@ -203,7 +199,148 @@ export const experiencesByLang: Record<Language, Experience[]> = {
   ]
 };
 
-export const projectsByLang: Record<Language, Project[]> = {
+export const personalProjectsByLang: Record<Language, Project[]> = {
+  fr: [
+    {
+      id: "pers-1",
+      title: "PossumAgent",
+      period: "Projet Open Source",
+      category: "IA & NLP",
+      url: "https://github.com/atef01/PossumAgent",
+      imageUrl: "https://raw.githubusercontent.com/atef01/PossumAgent/main/assets/possumagent-header.jpeg",
+      isPersonalProject: true,
+      description: [
+        "Espace de travail partagé pour les agents d'IA codeurs, supportant la coordination, le suivi des tâches, les instructions et la collaboration.",
+        "Inclut un carnet de tâches par projet et un serveur MCP intégré pour le suivi du progrès et la passation entre agents."
+      ],
+      technologies: ["Node.js", "TypeScript", "MCP", "CLI"]
+    },
+    {
+      id: "pers-2",
+      title: "Texoryn",
+      period: "Projet Open Source",
+      category: "IA & NLP",
+      url: "https://github.com/atef01/Texoryn",
+      isPersonalProject: true,
+      description: [
+        "Plateforme d'intelligence PDF et RAG auto-hébergée avec traitement de documents, recherche sémantique, embeddings et récupération avec citations.",
+        "Backend FastAPI, adaptateur parser Rust, persistance SQLite/PostgreSQL, recherche FTS5, embeddings optionnels (BAAI/bge-m3, pgvector/Qdrant)."
+      ],
+      technologies: ["Python", "FastAPI", "Rust", "SQLite", "PostgreSQL", "Recherche Vectorielle", "RAG"]
+    },
+    {
+      id: "pers-3",
+      title: "Themedna",
+      period: "Projet Open Source",
+      category: "Web & Cloud",
+      url: "https://github.com/atef01/themedna",
+      imageUrl: "https://raw.githubusercontent.com/atef01/themedna/main/assets/cover.png",
+      isPersonalProject: true,
+      description: [
+        "Outil d'extraction de systèmes de design web générant des règles, compétences et documentation réutilisables pour les agents d'IA codage.",
+        "Package npm avec serveur MCP, action GitHub et support multi-agents (Cursor, Copilot, Claude Code, Codex, etc.)."
+      ],
+      technologies: ["TypeScript", "Node.js", "MCP", "npm"]
+    },
+    {
+      id: "pers-4",
+      title: "AgentRoadmap",
+      period: "Projet Open Source",
+      category: "IA & NLP",
+      url: "https://github.com/atef01/agentroadmap",
+      isPersonalProject: true,
+      description: [
+        "Serveur MCP local offrant aux agents planificateur et codeur une boîte de réception partagée et une mémoire de projet pour le développement assisté par IA.",
+        "Coordination sans appel d'API LLM, avec modes stdio et HTTP."
+      ],
+      technologies: ["TypeScript", "Node.js", "MCP"]
+    },
+    {
+      id: "pers-5",
+      title: "Texoryn PDF Text Parser",
+      period: "Projet Open Source",
+      category: "Web & Cloud",
+      url: "https://github.com/atef01/texoryn-pdf-text-parser",
+      isPersonalProject: true,
+      description: [
+        "Composant d'extraction de texte PDF basé sur Rust utilisé dans l'écosystème Texoryn.",
+        "Extraction de la couche texte des pages PDF avec support OCR optionnel via Tesseract, sortie JSONL par page."
+      ],
+      technologies: ["Rust", "PDFium", "Tesseract", "JSONL"]
+    }
+  ],
+  en: [
+    {
+      id: "pers-1",
+      title: "PossumAgent",
+      period: "Open Source Project",
+      category: "IA & NLP",
+      url: "https://github.com/atef01/PossumAgent",
+      imageUrl: "https://raw.githubusercontent.com/atef01/PossumAgent/main/assets/possumagent-header.jpeg",
+      isPersonalProject: true,
+      description: [
+        "Shared workspace for AI coding agents, supporting coordination, task tracking, instructions, and collaboration.",
+        "Includes a per-project task ledger and a built-in MCP server for progress tracking and cross-agent handoff."
+      ],
+      technologies: ["Node.js", "TypeScript", "MCP", "CLI"]
+    },
+    {
+      id: "pers-2",
+      title: "Texoryn",
+      period: "Open Source Project",
+      category: "IA & NLP",
+      url: "https://github.com/atef01/Texoryn",
+      isPersonalProject: true,
+      description: [
+        "Self-hosted PDF intelligence and RAG platform featuring document processing, semantic search, embeddings, and citation-based retrieval.",
+        "FastAPI backend, Rust parser adapter, SQLite/PostgreSQL persistence, FTS5 search, optional embeddings (BAAI/bge-m3, pgvector/Qdrant)."
+      ],
+      technologies: ["Python", "FastAPI", "Rust", "SQLite", "PostgreSQL", "Vector Search", "RAG"]
+    },
+    {
+      id: "pers-3",
+      title: "Themedna",
+      period: "Open Source Project",
+      category: "Web & Cloud",
+      url: "https://github.com/atef01/themedna",
+      imageUrl: "https://raw.githubusercontent.com/atef01/themedna/main/assets/cover.png",
+      isPersonalProject: true,
+      description: [
+        "Tool for extracting website design systems and generating reusable instructions for AI coding agents.",
+        "npm package with MCP server, GitHub Action, and multi-agent support (Cursor, Copilot, Claude Code, Codex, etc.)."
+      ],
+      technologies: ["TypeScript", "Node.js", "MCP", "npm"]
+    },
+    {
+      id: "pers-4",
+      title: "AgentRoadmap",
+      period: "Open Source Project",
+      category: "IA & NLP",
+      url: "https://github.com/atef01/agentroadmap",
+      isPersonalProject: true,
+      description: [
+        "Local MCP server giving planner and coder agents a shared mailbox and project memory for AI-assisted software development.",
+        "No LLM API calls, with stdio and HTTP modes."
+      ],
+      technologies: ["TypeScript", "Node.js", "MCP"]
+    },
+    {
+      id: "pers-5",
+      title: "Texoryn PDF Text Parser",
+      period: "Open Source Project",
+      category: "Web & Cloud",
+      url: "https://github.com/atef01/texoryn-pdf-text-parser",
+      isPersonalProject: true,
+      description: [
+        "Rust-based PDF text extraction component used in the Texoryn ecosystem.",
+        "Text-layer extraction from PDF pages with optional Tesseract OCR, JSONL output per page."
+      ],
+      technologies: ["Rust", "PDFium", "Tesseract", "JSONL"]
+    }
+  ]
+};
+
+export const professionalProjectsByLang: Record<Language, Project[]> = {
   fr: [
     {
       id: "proj-1",
@@ -388,11 +525,11 @@ export const aiQnaByLang: Record<Language, { q: string; a: string }[]> = {
   fr: [
     {
       q: "Quelles sont les compétences principales d'Atef ?",
-      a: "Atef est un Développeur Full Stack Senior maîtrisant Java (Spring Boot, JavaFX, Android), Python (Django, FastAPI, NLP, Agents IA), Angular et PHP (Laravel, plugins E-commerce PrestaShop/Shopify/Magento). Il possède une solide expertise en IA (LangChain4j, Milvus, Qdrant, CLIP, LLM APIs) et en bases de données vectorielles."
+      a: "Atef est un Développeur Full Stack Senior maîtrisant Java (Spring Boot, JavaFX, Android), Python (Django, FastAPI, NLP, Agents IA), Angular, TypeScript et PHP (Laravel, plugins E-commerce PrestaShop/Shopify/Magento). Il possède une solide expertise en IA (LLM APIs, RAG, recherche sémantique, embeddings, Milvus, Qdrant, CLIP) et en bases de données vectorielles."
     },
     {
       q: "Quelle est son expérience en Intelligence Artificielle et LLM ?",
-      a: "Atef a conçu et développé des moteurs de recherche d'images avec CLIP et Milvus, une solution de recherche sémantique avec LangChain4j pour une encyclopédie juridique, des pipelines NLP avec SpaCy et Elasticsearch chez Ubiai, ainsi que des agents IA et intégrations d'APIs LLM (OpenAI, Claude) pour l'optimisation de catalogues e-commerce chez PulpTeck."
+      a: "Atef a conçu et développé des moteurs de recherche d'images avec CLIP et Milvus, une solution de recherche sémantique avec LangChain4j pour une encyclopédie juridique, des pipelines NLP avec SpaCy et Elasticsearch chez Ubiai, ainsi que des agents IA et intégrations d'APIs LLM (OpenAI, Claude) pour l'optimisation de catalogues e-commerce chez PulpTeck. Il a également créé des projets open source autour de l'IA : PossumAgent (espace de travail pour agents IA), Texoryn (plateforme RAG PDF), AgentRoadmap (coordination MCP) et Themedna (extraction de design system)."
     },
     {
       q: "Quelles sont ses certifications professionnelles ?",
@@ -406,11 +543,11 @@ export const aiQnaByLang: Record<Language, { q: string; a: string }[]> = {
   en: [
     {
       q: "What are Atef's core technical skills?",
-      a: "Atef is a Senior Full Stack Developer proficient in Java (Spring Boot, JavaFX, Android), Python (Django, FastAPI, NLP, AI Agents), Angular, and PHP (Laravel, PrestaShop/Shopify/Magento plugins). He possesses deep expertise in AI (LangChain4j, Milvus, Qdrant, CLIP, LLM APIs) and vector databases."
+      a: "Atef is a Senior Full-Stack Developer proficient in Java (Spring Boot, JavaFX, Android), Python (Django, FastAPI, NLP, AI Agents), Angular, TypeScript, and PHP (Laravel, PrestaShop/Shopify/Magento plugins). He possesses deep expertise in AI (LLM APIs, RAG, semantic search, embeddings, Milvus, Qdrant, CLIP) and vector databases."
     },
     {
       q: "What is his background in AI & LLMs?",
-      a: "Atef built AI image search engines with CLIP & Milvus, semantic legal search engines using LangChain4j, NLP pipelines with SpaCy & Elasticsearch at Ubiai, and AI agents with LLM API integrations (OpenAI, Claude) for automated e-commerce catalog optimization at PulpTeck."
+      a: "Atef built AI image search engines with CLIP & Milvus, semantic legal search engines using LangChain4j, NLP pipelines with SpaCy & Elasticsearch at Ubiai, and AI agents with LLM API integrations (OpenAI, Claude) for automated e-commerce catalog optimization at PulpTeck. He also created open-source AI projects: PossumAgent (shared workspace for AI coding agents), Texoryn (self-hosted PDF RAG platform), AgentRoadmap (MCP-based planning), and Themedna (design system extraction for AI agents)."
     },
     {
       q: "What professional certifications does he hold?",
@@ -458,9 +595,12 @@ export const uiTranslations = {
     },
     projects: {
       badge: "Réalisations Clés",
-      title: "Projets Majeurs & Innovations IA",
+      title: "Projets & Innovations IA",
+      personalSection: "Projets Open Source Personnels",
+      professionalSection: "Projets Professionnels & Freelance",
       contextLabel: "Contexte :",
       visitProject: "Visiter le projet",
+      viewSource: "Voir le code source",
       categories: {
         all: "Tous",
         ia: "IA & NLP",
@@ -529,9 +669,12 @@ export const uiTranslations = {
     },
     projects: {
       badge: "Key Achievements",
-      title: "Major Projects & AI Innovations",
+      title: "Projects & AI Innovations",
+      personalSection: "Personal Open-Source Projects",
+      professionalSection: "Professional & Freelance Projects",
       contextLabel: "Context:",
       visitProject: "Visit project",
+      viewSource: "View source code",
       categories: {
         all: "All",
         ia: "AI & NLP",

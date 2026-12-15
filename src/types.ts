@@ -26,6 +26,8 @@ export interface Project {
   category: 'IA & NLP' | 'E-commerce' | 'Web & Cloud' | 'Scraping';
   description: string[];
   technologies: string[];
+  isPersonalProject?: boolean;
+  imageUrl?: string;
 }
 
 export interface Education {

@@ -25,10 +25,12 @@ export const AiAssistant: React.FC<AiAssistantProps> = ({ lang }) => {
         setCustomResponse("Atef utilise Python depuis plusieurs années pour le développement backend (Django, FastAPI), le Web Scraping (BeautifulSoup, Playwright, Selenium), et les architectures d'Agents IA avec LLM (OpenAI, Claude) et bases vectorielles.");
       } else if (query.includes('java') || query.includes('spring')) {
         setCustomResponse("Côté Java, Atef détient 3 certifications Oracle. Il a développé avec Spring Boot, JavaFX, Android, et LangChain4j pour la recherche sémantique juridique.");
-      } else if (query.includes('angular') || query.includes('frontend')) {
+      } else if (query.includes('angular') || query.includes('frontend') || query.includes('typescript')) {
         setCustomResponse("Atef maîtrise Angular, TypeScript, Webpack, jQuery et Bootstrap pour construire des dashboards d'administration réactifs, des widgets personnalisés et des applications web modernes.");
-      } else if (query.includes('e-commerce') || query.includes('shopify') || query.includes('prestashop')) {
+      } else if (query.includes('e-commerce') || query.includes('shopify') || query.includes('prestashop') || query.includes('magento') || query.includes('wix') || query.includes('wordpress')) {
         setCustomResponse("Pendant 6 ans chez PulpTeck (certishopping.com), Atef a conçu et maintenu des plugins & apps pour Shopify, PrestaShop, Wix, WooCommerce et Magento avec intégration des APIs Google Ads et Meta.");
+      } else if (query.includes('ia') || query.includes('llm') || query.includes('rag') || query.includes('agent') || query.includes('intelligence artificielle')) {
+        setCustomResponse("Atef a développé des agents IA et des intégrations d'APIs LLM (OpenAI, Claude) pour l'enrichissement de catalogues produits et l'optimisation de campagnes marketing. Il a également créé des projets open source IA : PossumAgent, Texoryn (plateforme RAG PDF), AgentRoadmap et Themedna.");
       } else if (query.includes('contact') || query.includes('email') || query.includes('telephone') || query.includes('recruter')) {
         setCustomResponse("Vous pouvez contacter Atef directement par téléphone au +216 55 791 882 ou par e-mail à atef.zoiaidi@gmail.com.");
       } else {
@@ -39,14 +41,16 @@ export const AiAssistant: React.FC<AiAssistantProps> = ({ lang }) => {
         setCustomResponse("Atef has been using Python for several years for backend development (Django, FastAPI), web scraping (BeautifulSoup, Playwright, Selenium), and AI Agent architectures with LLMs and vector databases.");
       } else if (query.includes('java') || query.includes('spring')) {
         setCustomResponse("On the Java side, Atef holds 3 Oracle certifications. He has developed with Spring Boot, JavaFX, Android, and LangChain4j for legal semantic search.");
-      } else if (query.includes('angular') || query.includes('frontend')) {
+      } else if (query.includes('angular') || query.includes('frontend') || query.includes('typescript')) {
         setCustomResponse("Atef masters Angular, TypeScript, Webpack, jQuery, and Bootstrap to build reactive administration dashboards, custom widgets, and modern web applications.");
-      } else if (query.includes('e-commerce') || query.includes('shopify') || query.includes('prestashop')) {
+      } else if (query.includes('e-commerce') || query.includes('shopify') || query.includes('prestashop') || query.includes('magento') || query.includes('wix') || query.includes('wordpress')) {
         setCustomResponse("During 6 years at PulpTeck (certishopping.com), Atef designed and maintained plugins & apps for Shopify, PrestaShop, Wix, WooCommerce, and Magento with Google Ads and Meta API integrations.");
+      } else if (query.includes('ai') || query.includes('llm') || query.includes('rag') || query.includes('agent') || query.includes('artificial intelligence')) {
+        setCustomResponse("Atef has developed AI agents and LLM API integrations (OpenAI, Claude) for product catalog enrichment and marketing campaign optimization. He also created open-source AI projects: PossumAgent, Texoryn (self-hosted PDF RAG platform), AgentRoadmap, and Themedna.");
       } else if (query.includes('contact') || query.includes('email') || query.includes('phone') || query.includes('hire')) {
         setCustomResponse("You can contact Atef directly by phone at +216 55 791 882 or by email at atef.zoiaidi@gmail.com.");
       } else {
-        setCustomResponse(`Atef Zoiaidi is a Senior Full Stack Developer with a Master's degree in Big Data and 3 Oracle certifications. He brings 8+ years of experience across major projects in Java, Python, Angular, E-commerce, and Artificial Intelligence.`);
+        setCustomResponse(`Atef Zoiaidi is a Senior Full-Stack Developer with a Master's degree in Big Data and 3 Oracle certifications. He brings 8+ years of experience across major projects in Java, Python, Angular, E-commerce, and Artificial Intelligence.`);
       }
     }
 
